@@ -1,0 +1,31 @@
+# ===== RAG 核心依赖 =====
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+chromadb>=0.5.0
+
+# ===== 文档解析 =====
+pymupdf>=1.24.0        # PDF 解析 (fitz)
+python-docx>=1.1.0     # Word 文档解析
+markdown>=3.6          # Markdown 解析
+pdfplumber>=0.11.0     # PDF 表格提取
+chardet>=5.2.0         # 文件编码自动检测
+
+# ===== API 调用 =====
+openai>=1.50.0         # OpenAI SDK，同样兼容 DeepSeek/通义千问等
+
+# ===== Web 前端 =====
+streamlit>=1.38.0
+
+# ===== 本地 Embedding（DeepSeek 无 Embedding API，用本地模型免费替代）=====
+sentence-transformers>=3.0.0
+langchain-huggingface>=0.1.0
+langchain-chroma>=0.2.0
+
+# ===== 检索优化 =====
+rank-bm25>=0.2.2        # BM25 关键词检索
+FlagEmbedding>=1.3.0    # BGE Reranker 重排序
+
+# ===== 工具 =====
+python-dotenv>=1.0.0   # 环境变量管理
+tiktoken>=0.7.0        # Token 计数
